@@ -119,5 +119,21 @@ const holidays = {
   "2030-12-24": "Christmas Eve",
   "2030-12-25": "Christmas Day",
   "2030-12-31": "New Year's Eve",
+}
 
+/* Find the holiday, if any, associated with working date.
+ * The holidays are stored in holidays.js.
+ * @param workingDate {Date} the date to check for holiday
+*/
+function getHolidayName(workingDate) {
+  const fullYear = workingDate.getFullYear();
+  // Index months from 1, not 0. This makes it easier to work with actual dates.
+  const reIndexedMonth = workingDate.getMonth() + 1;
+  const dayOfMonth = workingDate.getDate();
+  const dateKey = `${fullYear}-${reIndexedMonth}-${dayOfMonth}`;
+  if (holidays.hasOwnProperty(dateKey)) {
+    return holidays[dateKey];
+  }
+
+  return "";
 }

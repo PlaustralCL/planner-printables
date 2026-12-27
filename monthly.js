@@ -27,7 +27,7 @@ function buildMonthTable(monthNum) {
   for (let row = 1; row <= 6; row++) {
     const newRow = document.createElement("tr");
     newRow.id = `row${month}${row}`;
-    
+
     for (let col = 0; col < 7; col++) {
       const newCell = document.createElement("td");
       const cellId = `cell${month}${row}${col}`;
@@ -46,10 +46,10 @@ function addYearToMonthName(monthNum) {
   const monthNameId = `month${monthNum}-name`;
   const monthNameElement = document.getElementById(monthNameId);
   const monthName = monthNameElement.textContent.split(" ")[0];
-  monthNameElement.textContent = `${monthName} ${year}`;  
+  monthNameElement.textContent = `${monthName} ${year}`;
 }
 
-/* Add the dates to a month table. 
+/* Add the dates to a month table.
  * @param date {date} is a date representing a day in the month.
  * This will be used to find the appropriate year and month.
  */
@@ -63,18 +63,18 @@ function populateMonthDates(date) {
     for (let cell = 0; cell < 7; cell++) {
       const currentCell = document.getElementById(`cell${month}${row}${cell}`);
       currentCell.textContent = "";
-      if (month === workingDate.getMonth() && workingDate.getDay() === cell) {        
+      if (month === workingDate.getMonth() && workingDate.getDay() === cell) {
         // Add the date to the cell
         const dateSpan = document.createElement("span");
         dateSpan.textContent = workingDate.getDate();
-        currentCell.append(dateSpan);        
+        currentCell.append(dateSpan);
         // Check for holidays. If the day is a holiday, add it to the cell.
-        const holidayName = getHolidayName(workingDate);      
+        const holidayName = getHolidayName(workingDate);
         if (holidayName != "") {
           const holidaySpan = document.createElement("span");
           holidaySpan.textContent = holidayName;
           holidaySpan.classList.add("holiday-name");
-          currentCell.append(holidaySpan); 
+          currentCell.append(holidaySpan);
         }
         workingDate.setDate(workingDate.getDate() + 1);
       } else {
@@ -90,18 +90,18 @@ function populateMonthDates(date) {
  * The holidays are stored in holidays.js.
  * @param workingDate {Date} the date to check for holiday
 */
-function getHolidayName(workingDate) {
-  const fullYear = workingDate.getFullYear();
-  // Index months from 1, not 0. This makes it easier to work with actual dates.
-  const reIndexedMonth = workingDate.getMonth() + 1; 
-  const dayOfMonth = workingDate.getDate();
-  const dateKey = `${fullYear}-${reIndexedMonth}-${dayOfMonth}`;
-  if (holidays.hasOwnProperty(dateKey)) {
-    return holidays[dateKey];
-  }
+// function getHolidayName(workingDate) {
+//   const fullYear = workingDate.getFullYear();
+//   // Index months from 1, not 0. This makes it easier to work with actual dates.
+//   const reIndexedMonth = workingDate.getMonth() + 1;
+//   const dayOfMonth = workingDate.getDate();
+//   const dateKey = `${fullYear}-${reIndexedMonth}-${dayOfMonth}`;
+//   if (holidays.hasOwnProperty(dateKey)) {
+//     return holidays[dateKey];
+//   }
 
-  return "";
-}
+//   return "";
+// }
 
 /*
  * Add a class to change the height of the week row based on the
@@ -142,7 +142,7 @@ function addYear() {
   for (month = 0; month < 12; month++) {
     populateMonthDates(new Date(year, month, 1));
     sizeWeeklyRows(month);
-    addYearToMonthName(month);    
+    addYearToMonthName(month);
   }
 }
 
@@ -152,7 +152,7 @@ function subtractYear() {
   for (month = 0; month < 12; month++) {
     populateMonthDates(new Date(year, month, 1));
     sizeWeeklyRows(month);
-    addYearToMonthName(month);    
+    addYearToMonthName(month);
   }
 }
 
