@@ -2,17 +2,24 @@ h1 {
   color: #343a40;
   margin-bottom: 0;
 }
+
 table {
   border-collapse: collapse;
   table-layout: fixed;
 }
-
 
 .weekly-line-large {
   color: #343a40;
   font-weight: bold;
   height: 8mm;
 }
+
+.weekly-line-first {
+  color: #343a40;
+  font-weight: bold;
+  height: 4mm;
+}
+
 
 .weekly-line:first-child {
   border-bottom: 1px solid #e0e0e0;
@@ -22,18 +29,18 @@ table {
   border-bottom: 1px solid #e0e0e0;
 }
 
-.current-week {
-  background-color: #dbdbdb; /* #ebebeb */
-}
-
-
 tr:has(.weekly-line) {
   height: 5.2mm;
+}
+
+.current-week {
+  background-color: #dbdbdb; /* #ebebeb */
 }
 
 .large-col {
   width: 5.5in;
 }
+
 .small-col {
   width: 6mm;
 }
@@ -69,6 +76,14 @@ tr:has(.weekly-line) {
 .month-container {
   max-width: 4rem;
   text-align: center;
+}
+
+.holiday-name {
+  display: inline-block;
+  font-size: 10px;
+  margin-left: 10px;
+  text-align: right;
+  /*vertical-align: top;*/
 }
 
 @media print {

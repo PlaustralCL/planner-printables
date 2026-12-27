@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <title>Weekly</title>
     <link rel="stylesheet" href="weekly-styles.css" />
+    <script src="holidays.js"></script>
     <script src="weekly.js" defer></script>
   </head>
   <body>
@@ -81,9 +82,13 @@
           </colgroup>
           <tbody>
             <tr class="row-large">
-              <td id="day1" class="weekly-line weekly-line-large">0 Monday</td>
-              <td class="weekly-line weekly-line-large"></td>
-              <td id="day4" class="weekly-line weekly-line-large">0 Thursday</td>
+              <td class="weekly-line weekly-line-first">
+                  <span id="day1">0 Monday</span>
+                  <span id="holiday1" class="holiday-name"></span></td>
+              <td class="weekly-line weekly-line-first"></td>
+              <td class="weekly-line weekly-line-first">
+                  <span id="day4">0 Thursday</span>
+                  <span id="holiday4" class="holiday-name"></span></td>
             </tr>
             <tr>
               <td class="weekly-line"></td>
@@ -136,65 +141,76 @@
               <td class="weekly-line"></td>
             </tr>
             <tr>
-              <td id="day2" class="weekly-line weekly-line-large">0 Tuesday</td>
-              <td class="weekly-line weekly-line-large"></td>
-              <td id="day5" class="weekly-line weekly-line-large">0 Friday</td>
-            </tr>
-            <tr>
-              <td class="weekly-line"></td>
-              <td class="weekly-line"></td>
-              <td class="weekly-line"></td>
-            </tr>
-            <tr>
-              <td class="weekly-line"></td>
-              <td class="weekly-line"></td>
-              <td class="weekly-line"></td>
-            </tr>
-            <tr>
-              <td class="weekly-line"></td>
-              <td class="weekly-line"></td>
-              <td class="weekly-line"></td>
-            </tr>
-            <tr>
-              <td class="weekly-line"></td>
-              <td class="weekly-line"></td>
-              <td class="weekly-line"></td>
-            </tr>
-            <tr>
-              <td class="weekly-line"></td>
-              <td class="weekly-line"></td>
-              <td class="weekly-line"></td>
-            </tr>
-            <tr>
-              <td class="weekly-line"></td>
-              <td class="weekly-line"></td>
-              <td class="weekly-line"></td>
-            </tr>
-            <tr>
-              <td class="weekly-line"></td>
-              <td class="weekly-line"></td>
-              <td class="weekly-line"></td>
-            </tr>
-            <tr>
-              <td class="weekly-line"></td>
-              <td class="weekly-line"></td>
-              <td class="weekly-line"></td>
-            </tr>
-            <tr>
-              <td class="weekly-line"></td>
-              <td class="weekly-line"></td>
-              <td class="weekly-line"></td>
-            </tr>
-            <tr>
-              <td class="weekly-line"></td>
-              <td class="weekly-line"></td>
-              <td class="weekly-line"></td>
-            </tr>
-            <tr>
-              <td id="day3" class="weekly-line weekly-line-large">0 Wednesday</td>
+              <td class="weekly-line weekly-line-large">
+                  <span id="day2">0 Tuesday</span>
+                  <span id="holiday2" class="holiday-name"></span></td>
               <td class="weekly-line weekly-line-large"></td>
               <td class="weekly-line weekly-line-large">
-                <span id="day6">0 Saturday</span> / <span id="day0">0 Sunday</span>
+                  <span id="day5">0 Friday</span>
+                  <span id="holiday5" class="holiday-name"></span></td>
+            </tr>
+            <tr>
+              <td class="weekly-line"></td>
+              <td class="weekly-line"></td>
+              <td class="weekly-line"></td>
+            </tr>
+            <tr>
+              <td class="weekly-line"></td>
+              <td class="weekly-line"></td>
+              <td class="weekly-line"></td>
+            </tr>
+            <tr>
+              <td class="weekly-line"></td>
+              <td class="weekly-line"></td>
+              <td class="weekly-line"></td>
+            </tr>
+            <tr>
+              <td class="weekly-line"></td>
+              <td class="weekly-line"></td>
+              <td class="weekly-line"></td>
+            </tr>
+            <tr>
+              <td class="weekly-line"></td>
+              <td class="weekly-line"></td>
+              <td class="weekly-line"></td>
+            </tr>
+            <tr>
+              <td class="weekly-line"></td>
+              <td class="weekly-line"></td>
+              <td class="weekly-line"></td>
+            </tr>
+            <tr>
+              <td class="weekly-line"></td>
+              <td class="weekly-line"></td>
+              <td class="weekly-line"></td>
+            </tr>
+            <tr>
+              <td class="weekly-line"></td>
+              <td class="weekly-line"></td>
+              <td class="weekly-line"></td>
+            </tr>
+            <tr>
+              <td class="weekly-line"></td>
+              <td class="weekly-line"></td>
+              <td class="weekly-line"></td>
+            </tr>
+            <tr>
+              <td class="weekly-line"></td>
+              <td class="weekly-line"></td>
+              <td class="weekly-line"></td>
+            </tr>
+            <tr>
+              <td class="weekly-line weekly-line-large">
+                  <span id="day3">0 Wednesday</span>
+                  <span id="holiday3" class="holiday-name"></span>
+              </td>
+              <td class="weekly-line weekly-line-large"></td>
+              <td class="weekly-line weekly-line-large">
+                <span id="day6">0 Saturday</span>
+                <span id="holiday6" class="holiday-name"></span>
+
+                <span id="day0">0 Sunday</span>
+                <span id="holiday0" class="holiday-name"></span>
               </td>
             </tr>
             <tr>

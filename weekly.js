@@ -101,15 +101,28 @@ function setMonthHeaders() {
   header2.textContent = headerText2;
 }
 
+/* Add dates to the days in the weekly lines
+ * Add holiday names next to the day names, where needed.
+ */
 function setWeeklyDates() {
-  // Add dates to the days in the weekly lines
   //workingDate = mondayFullDate;
   workingDate = new Date(mondayFullDate.getFullYear(), mondayFullDate.getMonth(), mondayFullDate.getDate());
   for (i = 1; i < 8; i++) {
     const dayId = document.getElementById(`day${i % 7}`);
-    currentValue = dayId.textContent;
-    dayName = currentValue.split(" ")[1];
+    // currentDateAndDay is initialzied in the html file to be '0 DayOfTheWeek'.
+    // For example, '0 Tuesday'
+    currentDateAndDay = dayId.textContent;
+    dayName = currentDateAndDay.split(" ")[1];
     dayId.textContent = `${workingDate.getDate()} ${dayName}`;
+
+    const holidayId = document.getElementById(`holiday${i % 7}`);
+    holidayId.textContent = "";
+    const holidayName = getHolidayName(workingDate);
+    // console.log(holidayName)
+    console.log(holidayId)
+    if (holidayName != "") {
+      holidayId.textContent = holidayName;
+    }
     workingDate.setDate(workingDate.getDate() + 1);
   }
 }
