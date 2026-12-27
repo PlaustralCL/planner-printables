@@ -12,4 +12,7 @@ The weekly and monthly pages were designed to be printed on only one
 side of the paper. This creates a blank sheet for notes or a scracth pad for
 each week.
 
+The page layout assumes that the printer margins are set to zero. For best
+results when printing, set the printer margins to zero/ none.
+
 [Live demo](https://plaustralcl.github.io/planner-printables/)
